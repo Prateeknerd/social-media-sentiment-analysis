@@ -1,7 +1,7 @@
 """SQL aggregations of prediction events, with shared parameterized filters."""
 import uuid
 
-from sqlalchemy import func, select
+from sqlalchemy import func, select, text
 from sqlalchemy.orm import Session
 
 from src.database.models import DataSource, Post
@@ -60,3 +60,48 @@ def breakdown(session: Session, dimension: str, *, model_id=None, source_id=None
     if dimension == "models":
         return [{"model_id": row[0], "artifact_version": row[1], "sentiment": row[2], "count": row[3]} for row in rows]
     return [{"split": row[0], "sentiment": row[1], "count": row[2]} for row in rows]
+
+
+# A small transparent function-word list for descriptive counts, not model preprocessing.
+STOPWORDS = ["a", "an", "and", "are", "as", "at", "be", "by", "for", "from", "in", "is", "it",
+             "of", "on", "or", "the", "to", "was", "were", "with", "http", "https", "user"]
+
+
+def keywords(session: Session, *, kind: str = "word", sentiment: str | None = None,
+             model_id: str | None = None, source_id: uuid.UUID | None = None,
+             split: str | None = None, limit: int = 20) -> list[dict]:
+    """Count word or hashtag occurrences in distinct stored posts using PostgreSQL."""
+    if kind not in ("word", "hashtag"):
+        raise ValueError("invalid token kind")
+    clauses = []
+    params = {"pattern": r"(#[[:alnum:]_]+)" if kind == "hashtag" else r"([[:alpha:]][[:alnum:]_']*)",
+              "strip": r"https?://[^[:space:]]+|www\.[^[:space:]]+|@[[:alnum:]_]+",
+              "stopwords": STOPWORDS if kind == "word" else [], "limit": limit}
+    if source_id is not None:
+        clauses.append("p.source_id = :source_id")
+        params["source_id"] = source_id
+    if split is not None:
+        clauses.append("p.dataset_split = :split")
+        params["split"] = split
+    pred_clauses = ["sp.post_id = p.id"]
+    if model_id is not None:
+        pred_clauses.append("sp.model_id = :model_id")
+        params["model_id"] = model_id
+    if sentiment is not None:
+        pred_clauses.append("sp.sentiment = :sentiment")
+        params["sentiment"] = sentiment
+    if model_id is not None or sentiment is not None:
+        clauses.append("EXISTS (SELECT 1 FROM sentiment_predictions sp WHERE " + " AND ".join(pred_clauses) + ")")
+    where = " AND ".join(clauses) if clauses else "TRUE"
+    query = text("""
+        SELECT lower(tokens.value[1]) AS token, count(*) AS frequency
+        FROM posts p
+        CROSS JOIN LATERAL regexp_matches(regexp_replace(p.text, :strip, ' ', 'gi'), :pattern, 'g') AS tokens(value)
+        WHERE """ + where + """
+          AND length(tokens.value[1]) >= 2
+          AND lower(tokens.value[1]) <> ALL(CAST(:stopwords AS text[]))
+        GROUP BY lower(tokens.value[1])
+        ORDER BY frequency DESC, token ASC
+        LIMIT :limit
+    """)
+    return [{"token": row[0], "frequency": row[1]} for row in session.execute(query, params)]

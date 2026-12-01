@@ -103,3 +103,62 @@ class SplitsBreakdown(BaseModel):
     items: list[SplitCount]
     limit: int
     offset: int
+
+
+class PostCount(BaseModel):
+    total_stored_posts: int
+
+
+class SourceInfo(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+    id: UUID
+    name: str
+    dataset_version: str
+
+
+class SourceList(BaseModel):
+    items: list[SourceInfo]
+    limit: int
+    offset: int
+
+
+class ExploredPost(BaseModel):
+    id: UUID
+    source_id: UUID
+    source_name: str
+    dataset_split: Split | None
+    text: str
+    original_timestamp: datetime | None
+    ingested_at: datetime
+    model: ModelId | None
+    sentiment: Sentiment | None
+    predicted_at: datetime | None
+
+
+class ExploreRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    q: str | None = Field(default=None, max_length=100)
+    source_id: UUID | None = None
+    split: Split | None = None
+    model: ModelId | None = None
+    sentiment: Sentiment | None = None
+    limit: int = Field(default=20, ge=1, le=50)
+    offset: int = Field(default=0, ge=0, le=1000000)
+
+
+class PostExploreResponse(BaseModel):
+    items: list[ExploredPost]
+    total: int
+    limit: int
+    offset: int
+
+
+class KeywordCount(BaseModel):
+    token: str
+    frequency: int
+
+
+class KeywordsResponse(BaseModel):
+    basis: Literal["distinct_posts"]
+    kind: Literal["word", "hashtag"]
+    items: list[KeywordCount]

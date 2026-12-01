@@ -1,0 +1,7 @@
+# Dashboard verification
+
+The Streamlit application was started against the local FastAPI service and a disposable PostgreSQL 17 instance. The database contained 10 sample training posts and two explicitly saved prediction events. The overview displayed 10 posts, 2 events and 2 distinct analyzed posts. The explorer and keyword pages displayed data from that database. Single and batch prediction were exercised with synthetic text; submitted text was not automatically saved. The model comparison displayed the saved reports, including 2,000 validation and 12,284 test rows. No held-out evaluation was rerun.
+
+After stopping PostgreSQL, the dashboard showed an unavailable message, and a DistilBERT prediction still succeeded. The saved model comparison does not depend on PostgreSQL. The disposable server and local UI processes were stopped after verification. A temporary password file was confirmed to contain only disposable test credentials; automatic policy review blocked its deletion. It is outside the repository and must be removed manually.
+
+The project's virtual environment passed 105 tests, including integration tests against a separate disposable PostgreSQL test database. Ruff passed, and `pip check` reported no broken requirements. The test run emitted one upstream Starlette TestClient deprecation warning. The screenshots in `docs/screenshots/` show aggregate sample data and saved evaluation results; they are not evidence of production performance or a deployed service.

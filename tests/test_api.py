@@ -203,3 +203,21 @@ def test_api_logs_do_not_include_text_or_exception_messages(tmp_path, monkeypatc
     with pytest.raises(PredictionFailed):
         manager.predict("logistic_regression", ["private user text"])
     assert "private user text" not in str(events)
+
+
+def test_comparison_includes_saved_class_metrics_and_confusion_matrices():
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1]
+    report = root / 'reports' / 'final_test_results.json'
+    if not report.is_file():
+        pytest.skip('Frozen evaluation reports are not present')
+    with TestClient(create_app(Settings(model_dir=root / 'models', report_dir=root / 'reports', device='cpu'))) as client:
+        response = client.get('/models/compare')
+        assert response.status_code == 200
+        body = response.json()
+        assert body['test_rows'] == 12284 and body['validation_rows'] == 2000
+        for model in body['models']:
+            assert set(model['test_metrics']['per_class']) == {'negative', 'neutral', 'positive'}
+            assert len(model['test_metrics']['confusion_matrix']) == 3
+            assert len(model['validation_metrics']['confusion_matrix']) == 3

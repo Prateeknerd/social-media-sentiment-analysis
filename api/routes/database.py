@@ -1,6 +1,6 @@
 """Explicit post access, opt-in prediction persistence, and SQL analytics."""
 from collections.abc import Callable
-from typing import Annotated, Any
+from typing import Annotated, Any, Literal
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
@@ -8,11 +8,16 @@ from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
 from api.database_schemas import (
+    ExploreRequest,
+    KeywordsResponse,
     ModelsBreakdown,
     Overview,
     PersistRequest,
+    PostCount,
+    PostExploreResponse,
     PostList,
     SentimentCounts,
+    SourceList,
     SourcesBreakdown,
     Split,
     SplitsBreakdown,
@@ -20,7 +25,7 @@ from api.database_schemas import (
 )
 from api.logging_config import get_logger
 from api.routes.predictions import run_prediction
-from api.schemas import ErrorResponse, ModelId
+from api.schemas import ErrorResponse, ModelId, Sentiment
 from src.database import analytics, repository
 from src.database.connection import DatabaseUnavailable
 
@@ -57,6 +62,29 @@ def list_posts(request: Request, source_id: UUID | None = None, split: Split | N
     items = database_call(request, lambda session: repository.list_posts(session, source_id=source_id,
                                                                          split=split, limit=limit, offset=offset))
     return {"items": items, "limit": limit, "offset": offset}
+
+
+@router.get("/posts/count", response_model=PostCount, responses=DB_ERROR,
+            summary="Count all stored posts independently of prediction events")
+def post_count(request: Request) -> dict:
+    return {"total_stored_posts": database_call(request, repository.count_posts)}
+
+
+@router.get("/sources", response_model=SourceList, responses=DB_ERROR,
+            summary="List stored source metadata")
+def list_sources(request: Request, limit: Annotated[int, Query(ge=1, le=100)] = 100,
+                 offset: Annotated[int, Query(ge=0, le=1000000)] = 0) -> dict:
+    items = database_call(request, lambda session: repository.list_sources(session, limit=limit, offset=offset))
+    return {"items": items, "limit": limit, "offset": offset}
+
+
+@router.post("/posts/search", response_model=PostExploreResponse, responses=DB_ERROR,
+             summary="Search paginated stored posts and their latest matching prediction",
+             description="Read-only search returns stored text; the search phrase is sent in the body to avoid URL logs.")
+def explore_posts(payload: ExploreRequest, request: Request) -> dict:
+    return database_call(request, lambda session: repository.explore_posts(session, search=payload.q,
+        source_id=payload.source_id, split=payload.split, model_id=payload.model,
+        sentiment=payload.sentiment, limit=payload.limit, offset=payload.offset))
 
 
 @router.delete("/posts/{post_id}", status_code=204, responses={**DB_ERROR, **NOT_FOUND},
@@ -155,3 +183,14 @@ def splits(request: Request, selected: Annotated[dict, Depends(filters)],
            offset: Annotated[int, Query(ge=0, le=1000000)] = 0) -> dict:
     return _breakdown(request, "splits", selected, limit, offset)
 
+
+
+@router.get("/analytics/keywords", response_model=KeywordsResponse, responses=DB_ERROR,
+            summary="Count frequent words or hashtags in distinct stored posts",
+            description="Descriptive token counts, not semantic topics. Filters use matching prediction events.")
+def keywords(request: Request, selected: Annotated[dict, Depends(filters)],
+             kind: Literal["word", "hashtag"] = "word", sentiment: Sentiment | None = None,
+             limit: Annotated[int, Query(ge=1, le=50)] = 20) -> dict:
+    items = database_call(request, lambda session: analytics.keywords(session, kind=kind,
+        sentiment=sentiment, **selected, limit=limit))
+    return {"basis": "distinct_posts", "kind": kind, "items": items}

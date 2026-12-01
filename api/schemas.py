@@ -1,7 +1,7 @@
 """Typed request and response contracts."""
 from typing import Annotated, Literal
 
-from pydantic import AfterValidator, BaseModel, ConfigDict, Field
+from pydantic import AfterValidator, BaseModel, ConfigDict, Field, model_validator
 
 ModelId = Literal["distilbert", "logistic_regression"]
 Sentiment = Literal["negative", "neutral", "positive"]
@@ -47,6 +47,14 @@ class Prediction(BaseModel):
     model: ModelId
     scores: Scores
 
+    @model_validator(mode="after")
+    def check_prediction(self):
+        if ("negative", "neutral", "positive")[self.class_index] != self.sentiment:
+            raise ValueError("Sentiment and class index do not agree")
+        if abs(sum(self.scores.model_dump().values()) - 1) > 0.001:
+            raise ValueError("Class scores must sum to one")
+        return self
+
 
 class SinglePredictionResponse(Prediction):
     inference_duration_ms: float = Field(ge=0, description="Batch inference wall time, excluding model loading and request handling.")
@@ -59,6 +67,13 @@ class BatchPredictionResponse(BaseModel):
     model: ModelId
     predictions: list[Prediction]
     inference_duration_ms: float = Field(ge=0, description="Total time for the complete batch, excluding model loading and request handling.")
+
+    @model_validator(mode="after")
+    def check_models(self):
+        if any(item.model != self.model for item in self.predictions):
+            raise ValueError("Batch predictions must use the requested model")
+        return self
+
     model_config = ConfigDict(json_schema_extra={"examples": [{"model": "distilbert", "predictions": [
         {"sentiment": "positive", "class_index": 2, "model": "distilbert",
          "scores": {"negative": 0.05, "neutral": 0.15, "positive": 0.8}}],
@@ -105,10 +120,20 @@ class ErrorResponse(BaseModel):
     model_config = ConfigDict(json_schema_extra={"examples": [{"detail": "Selected model is unavailable"}]})
 
 
+class ClassEvaluation(BaseModel):
+    precision: float
+    recall: float
+    f1: float
+    support: int
+
+
 class EvaluationMetrics(BaseModel):
     accuracy: float
     macro_f1: float
     weighted_f1: float
+    per_class: dict[Sentiment, ClassEvaluation] | None = None
+    confusion_matrix: list[list[int]] | None = None
+    label_order: list[Sentiment] | None = None
 
 
 class LatencyMeasurement(BaseModel):
@@ -121,6 +146,7 @@ class LatencyMeasurement(BaseModel):
 class ModelComparison(BaseModel):
     model: ModelId
     test_metrics: EvaluationMetrics
+    validation_metrics: EvaluationMetrics | None = None
     artifact_size_bytes: int
     validation_latency: list[LatencyMeasurement]
 
@@ -129,6 +155,7 @@ class ComparisonResponse(BaseModel):
     dataset: str
     dataset_revision: str
     test_rows: int
+    validation_rows: int | None = None
     test_disclosure: str
     latency_conditions: str
     models: list[ModelComparison]

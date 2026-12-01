@@ -5,7 +5,7 @@ import uuid
 from collections.abc import Iterable
 from typing import Any
 
-from sqlalchemy import delete, select
+from sqlalchemy import and_, delete, func, select, true
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
@@ -108,3 +108,48 @@ def store_prediction(session: Session, *, post_id: uuid.UUID, model_id: str, lab
     session.add(prediction)
     session.flush()
     return prediction
+
+
+def count_posts(session: Session) -> int:
+    return int(session.scalar(select(func.count()).select_from(Post)))
+
+
+def list_sources(session: Session, *, limit: int = 100, offset: int = 0) -> list[DataSource]:
+    return list(session.scalars(select(DataSource).order_by(DataSource.name, DataSource.dataset_version, DataSource.id)
+                                .limit(limit).offset(offset)))
+
+
+def explore_posts(session: Session, *, search: str | None = None, source_id: uuid.UUID | None = None,
+                  split: str | None = None, model_id: str | None = None, sentiment: str | None = None,
+                  limit: int = 20, offset: int = 0) -> dict:
+    """Page posts and their latest matching prediction without duplicating posts."""
+    conditions = []
+    if search:
+        conditions.append(Post.text.icontains(search, autoescape=True))
+    if source_id:
+        conditions.append(Post.source_id == source_id)
+    if split:
+        conditions.append(Post.dataset_split == split)
+    prediction_filters = []
+    if model_id:
+        prediction_filters.append(SentimentPrediction.model_id == model_id)
+    if sentiment:
+        prediction_filters.append(SentimentPrediction.sentiment == sentiment)
+    if prediction_filters:
+        conditions.append(Post.predictions.any(and_(*prediction_filters)))
+    count = int(session.scalar(select(func.count()).select_from(Post).where(*conditions)))
+    latest = (select(SentimentPrediction.model_id, SentimentPrediction.sentiment,
+                     SentimentPrediction.predicted_at)
+              .where(SentimentPrediction.post_id == Post.id, *prediction_filters)
+              .order_by(SentimentPrediction.predicted_at.desc(), SentimentPrediction.id.desc())
+              .limit(1).correlate(Post).lateral("latest_prediction"))
+    query = (select(Post, DataSource.name, latest.c.model_id, latest.c.sentiment, latest.c.predicted_at)
+             .join(DataSource, Post.source_id == DataSource.id).outerjoin(latest, true())
+             .where(*conditions).order_by(Post.ingested_at.desc(), Post.id)
+             .limit(limit).offset(offset))
+    items = [{"id": post.id, "source_id": post.source_id, "source_name": source_name,
+              "dataset_split": post.dataset_split, "text": post.text,
+              "original_timestamp": post.original_timestamp, "ingested_at": post.ingested_at,
+              "model": model, "sentiment": label, "predicted_at": predicted_at}
+             for post, source_name, model, label, predicted_at in session.execute(query)]
+    return {"items": items, "total": count, "limit": limit, "offset": offset}

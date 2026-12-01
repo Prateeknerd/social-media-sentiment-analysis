@@ -232,3 +232,34 @@ def test_unreachable_postgres_does_not_break_plain_prediction(tmp_path, monkeypa
         assert client.post("/predict", json={"text": "example"}).status_code == 200
         response = client.get("/analytics/overview")
         assert response.status_code == 503 and response.json() == {"detail": "Database is unavailable"}
+
+
+def test_dashboard_search_filters_and_keyword_counts_use_distinct_posts(db, tmp_path):
+    with db.session() as session:
+        repository.ensure_tweeteval_source(session)
+        records = [
+            {**row(10), "text": "Bright #Joy smiles 100%"},
+            {**row(11), "text": "Bright #Joy rain"},
+            {**row(12), "text": "Bright #Sad sad"},
+        ]
+        repository.insert_posts(session, records)
+        a = repository.get_post(session, records[0]["id"])
+        c = repository.get_post(session, records[2]["id"])
+        store(session, a, "distilbert", "positive", (0.1, 0.1, 0.8))
+        store(session, a, "distilbert", "positive", (0.1, 0.1, 0.8))
+        store(session, a, "logistic_regression", "negative", (0.8, 0.1, 0.1), "b")
+        store(session, c, "distilbert", "negative", (0.8, 0.1, 0.1))
+    settings = Settings(model_dir=tmp_path, report_dir=tmp_path, device="cpu")
+    with TestClient(create_app(settings, FakeManager(), FixedProvider(db))) as client:
+        assert client.get('/posts/count').json()['total_stored_posts'] == 3
+        assert len(client.get('/sources').json()['items']) == 1
+        search = client.post('/posts/search', json={'q': '100%', 'limit': 1}).json()
+        assert search['total'] == 1 and search['items'][0]['id'] == str(records[0]['id'])
+        filtered = client.post('/posts/search', json={'model': 'distilbert', 'sentiment': 'negative'}).json()
+        assert filtered['total'] == 1 and filtered['items'][0]['id'] == str(records[2]['id'])
+        counts = client.get('/analytics/keywords', params={'sentiment': 'positive'}).json()
+        words = {item['token']: item['frequency'] for item in counts['items']}
+        assert words['bright'] == 1
+        hashtags = client.get('/analytics/keywords', params={'kind': 'hashtag'}).json()
+        assert {item['token']: item['frequency'] for item in hashtags['items']} == {'#joy': 2, '#sad': 1}
+        assert client.post('/posts/search', json={'limit': 51}).status_code == 422

@@ -1,6 +1,6 @@
 # Social Media Sentiment Analysis
 
-An incremental portfolio project for classifying English social media posts as negative, neutral, or positive and exploring the results. The original dataset splits have been downloaded and audited. The traditional and transformer models have been trained and evaluated on validation and the original held-out test split; the FastAPI backend and optional PostgreSQL integration are available; the dashboard remains future work.
+An incremental portfolio project for classifying English social media posts as negative, neutral, or positive and exploring the results. The original dataset splits have been downloaded and audited. Both models have been evaluated on validation and the original held-out test split. FastAPI, optional PostgreSQL persistence, and a Streamlit dashboard are available locally.
 
 ## Initial architecture
 
@@ -11,7 +11,7 @@ Historical labeled posts -> validation and split audit -> preprocessing
   -> FastAPI inference -> PostgreSQL -> Streamlit analytics
 ```
 
-Training and inference are separate. The API will load an existing artifact, never train on a request. MLflow and transformer dependencies are available locally; PostgreSQL persistence and a database-only Compose configuration are available; the dashboard remains future work.
+Training and inference are separate. The API loads an existing artifact and never trains on a request. The dashboard calls the API and does not load models itself.
 
 ## Candidate dataset
 
@@ -42,12 +42,12 @@ If script activation is restricted, use `.venv\Scripts\python.exe` directly. Ins
 4. Train a majority-class benchmark and TF-IDF/logistic regression and select using validation (completed). The test holdout was evaluated after both configurations were frozen.
 5. Fine-tune a three-class DistilBERT model, track runs, and compare models on validation, including latency, size and error analysis (completed).
 6. Add the FastAPI inference backend and optional PostgreSQL persistence with retention controls (completed).
-7. Add the dashboard, keyword and topic analysis, and real timestamped data only when a suitable source is available.
+7. Add the dashboard and keyword-frequency analysis (completed). Real historical trends require a suitable timestamped source.
 8. Add CI, containers and deployment documentation; deploy if hosting resources are available.
 
 ## Current status and limitations
 
-The pinned TweetEval sentiment data has been downloaded locally; validation and final test metrics are available but no dashboard screenshots exist, and no hosted service or GitHub remote has been configured. Confidence values will be described as model scores unless calibration is evaluated. Automated preprocessing and validation tests run with `python -m pytest`.
+The pinned TweetEval sentiment data and model weights are local, Git-ignored artifacts; a fresh clone needs the artifacts recreated or obtained from a trusted source. No hosted service is configured. Model scores are not calibrated confidence probabilities. Automated tests run with `python -m pytest`.
 
 
 ## Dataset exploration
@@ -79,6 +79,40 @@ Both frozen models were evaluated once on the same 12,284 original test rows. Se
 ## FastAPI backend
 
 The backend serves both frozen local models. `api/main.py` defines the application, `api/routes/` defines the HTTP routes, and the model manager checks frozen artifact and inference-code hashes before lazily loading each model once per worker. Concurrent loads are synchronized, and inference for each model is serialized to limit resource contention. The server starts without loading either model; the first prediction for each model includes a loading delay. No training is performed by the API.
+
+## Streamlit dashboard
+
+The dashboard provides overview counts, individual and batch predictions, model comparison, a paginated post explorer, and word/hashtag frequencies. Counts distinguish prediction events from distinct posts. The comparison page reads saved validation and final test reports through the API; it does not repeat evaluation. Model size and latency charts show the recorded benchmark conditions.
+
+![Dashboard overview](docs/screenshots/overview.jpg)
+
+![Model comparison](docs/screenshots/model_comparison.jpg)
+
+Start the API and dashboard in separate PowerShell terminals, from the project directory:
+
+```powershell
+# Terminal 1
+.\.venv\Scripts\Activate.ps1
+python -m pip install -e ".[dev,transformer,api,dashboard]"
+$env:SENTIMENT_DEVICE = "auto" # auto, cpu, or cuda
+# Set SENTIMENT_DATABASE_URL and run the migrations first if analytics are needed.
+python -m uvicorn api.main:app --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+```powershell
+# Terminal 2
+.\.venv\Scripts\Activate.ps1
+$env:SENTIMENT_API_URL = "http://127.0.0.1:8000" # optional; this is the default
+python -m streamlit run dashboard/app.py --server.address 127.0.0.1 --server.port 8501
+```
+
+Open [the local dashboard](http://127.0.0.1:8501). For PostgreSQL installation, database setup and migrations, follow the section below. Prediction and saved model comparison work without a database; database views show an unavailable message until it is configured. Model weights are excluded from Git: see the model reports above for reproduction instructions, and use only trusted artifacts. The first prediction can be slow while the API loads a model. Restart the API after changing its configuration.
+
+Batch input supports one text per line or a UTF-8 CSV containing a `text` column, at most 1 MB, 32 nonblank texts per request, and 5,000 characters per text. Results can be downloaded as CSV; formula-like cells are escaped. Submitted texts are not automatically written to PostgreSQL, though they can remain in the local Streamlit session until cleared. The explorer explicitly returns stored text, so use the API and dashboard only in a trusted environment; neither provides authentication or rate limiting. Explorer filters are applied in PostgreSQL, and sentiment and model filters must match the same prediction event. Large source or grouped-result lists may be truncated, with a warning.
+
+Keywords are literal token frequencies, not semantic topics: URLs and mentions are removed and a small common-word list is omitted. Word matching depends on PostgreSQL's locale and is not a comprehensive multilingual tokenizer. Hashtags and words are counted across matching distinct posts, including repeated occurrences within a post. TweetEval has no original timestamps, so no historical sentiment trend is inferred from ingestion time. Scores are uncalibrated, and DistilBERT truncates after 128 tokens. See [dashboard verification](reports/dashboard_verification.md) for the local checks.
+
+If the dashboard cannot connect, check the API address, server process and firewall. If prediction fails, verify that the frozen model artifacts and manifest exist and that the selected device is available. If database views fail, check `SENTIMENT_DATABASE_URL`, PostgreSQL availability and migrations; the API must receive the variable in its own terminal.
 
 ### Installation and startup
 
@@ -179,6 +213,9 @@ The default is 10 training rows; `--start`, `--limit` (1–10,000), `--batch-siz
 | Method | Path | Purpose |
 | --- | --- | --- |
 | GET | `/posts` | List stored post metadata, without returning text; filters and pagination available |
+| GET | `/posts/count` | Count stored posts |
+| GET | `/sources` | List registered data sources |
+| POST | `/posts/search` | Search and filter stored post text with pagination |
 | DELETE | `/posts/{post_id}` | Delete a post and all its stored predictions |
 | DELETE | `/predictions/{prediction_id}` | Delete one prediction while retaining its post |
 | POST | `/posts/{post_id}/predictions` | Explicitly run a model on an existing stored post and save the result |
@@ -187,6 +224,7 @@ The default is 10 training rows; `--start`, `--limit` (1–10,000), `--batch-siz
 | GET | `/analytics/sources` | Predicted-label counts by source and dataset version |
 | GET | `/analytics/models` | Predicted-label counts by model and artifact version |
 | GET | `/analytics/splits` | Predicted-label counts by original dataset split |
+| GET | `/analytics/keywords` | Count words or hashtags across matching stored posts |
 
 All analytics use **prediction events**, not ground-truth labels. A post predicted twice contributes two events, while the overview's `total_analyzed_posts` counts distinct posts. Empty groups are omitted; if multiple labels tie for most frequent, alphabetical order breaks the tie. Analytics accept optional `model`, `source_id` and `split` filters; grouped endpoints and `/posts` support `limit` (1–100) and `offset` (0–1,000,000). Ingestion timestamps are never treated as original post timestamps or used for sentiment trends.
 
