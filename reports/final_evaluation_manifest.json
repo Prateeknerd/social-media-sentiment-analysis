@@ -1,0 +1,101 @@
+{
+  "created_utc": "2026-11-30T18:54:37.387401+00:00",
+  "note": "Frozen before this final evaluation; test labels had been inspected in earlier EDA but not used for model selection.",
+  "dataset": {
+    "id": "cardiffnlp/tweet_eval",
+    "configuration": "sentiment",
+    "revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+    "split": "test",
+    "expected_rows": 12284,
+    "policy": "original order and labels; no exclusions or fitting"
+  },
+  "label_mapping": {
+    "0": "negative",
+    "1": "neutral",
+    "2": "positive"
+  },
+  "traditional": {
+    "configuration": {
+      "name": "bigram_balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 100000,
+      "min_df": 2,
+      "C": 1.0,
+      "class_weight": "balanced"
+    },
+    "training_run_id": "1aa4ac3440bd457784007022ebe2f3c9",
+    "preprocessing": "saved FunctionTransformer normalize_batch and sentiment_tokenize with TF-IDF; lowercased in vectorizer"
+  },
+  "transformer": {
+    "configuration": {
+      "checkpoint": "distilbert/distilbert-base-uncased",
+      "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+      "dataset_revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "torch_version": "2.11.0+cu128",
+      "cuda_version": "12.8",
+      "python_version": "3.13.2",
+      "transformers_version": "4.57.6",
+      "train_rows": 45563,
+      "validation_rows": 2000,
+      "batch_size": 8,
+      "gradient_accumulation": 2,
+      "max_length": 128,
+      "learning_rate": 2e-05,
+      "epochs": 2,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "seed": 42,
+      "mixed_precision_fp16": true,
+      "smoke": false,
+      "train_truncated": 0,
+      "validation_truncated": 0
+    },
+    "best_epoch": 2,
+    "training_run_id": "2e57e550420746c890e3f83a9d4f61b1",
+    "preprocessing": "saved uncased WordPiece tokenizer on raw text; dynamic padding, truncation at 128"
+  },
+  "evaluation": {
+    "script": "scripts/final_evaluation.py",
+    "device": "cuda",
+    "transformer_batch_size": 16,
+    "precision": "fp32 inference",
+    "bootstrap_samples": 2000,
+    "bootstrap_seed": 42,
+    "bootstrap_method": "paired non-stratified percentile"
+  },
+  "environment": {
+    "python": "3.13.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "datasets": "4.8.5",
+    "safetensors": "0.8.0",
+    "mlflow-skinny": "3.18.0"
+  },
+  "sha256": {
+    "models/distilbert_sentiment/config.json": "2de43811fe7ab41b36248179864b77d94a7b897ae045e62a1e507cc57ce47514",
+    "models/distilbert_sentiment/model.safetensors": "8d516c4718a5c40b00aecc659c0358991fe90ac1b7adc9948c62627e4a1a6046",
+    "models/distilbert_sentiment/special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+    "models/distilbert_sentiment/tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "models/distilbert_sentiment/tokenizer_config.json": "21c3bea73b6711617c657664adcd4d0b02ce20d2db4b2ebdd722a6da8da28bcd",
+    "models/distilbert_sentiment/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "models/tfidf_logistic_regression.joblib": "32c754c84a0ef9eaeddbb03c33b3d14cb6341838c265f8c6a7f344ba2927c905",
+    "models/tfidf_logistic_regression.metadata.json": "8edd1d0a53c4fc11540372e86fa848b7e61e2ee7adf58f8a53f2dbf8c5d20634",
+    "scripts/final_evaluation.py": "838b08e1ef2ffa951a5740b217a670c361b3bdae5629c373329484bbc078f86b",
+    "src/data/preprocessing.py": "07d361acb469ff9baea4d9b30cec8b60bfd2916e8120ed3e67b1c25ab9f0d174",
+    "src/data/validation.py": "64af6f781b6234f9449c005685c983389518df7a1188274b531e62682e20fadb",
+    "src/models/bootstrap.py": "a86437b7fc7155937a27617bd64af3a65145474c8c81e46a961cdc1a0da5ca97",
+    "src/models/evaluate.py": "019b173c7ce2fe6d1bf7faef176989175912d955706f3df6ab184b4b45d2e445",
+    "src/models/features.py": "aca111bb3a19adb91f83081f4e00c8b7c7c75c117bc5ea4fcc90e8cc764ab6ce",
+    "src/models/transformer_predict.py": "2dd3c9ea5c9a2a2750312264e6103c4571677402819a9e10d2d376220aa7338e"
+  }
+}

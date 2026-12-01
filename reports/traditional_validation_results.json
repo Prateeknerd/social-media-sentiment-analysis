@@ -1,0 +1,412 @@
+{
+  "dataset_revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+  "train_rows": 45563,
+  "validation_rows": 2000,
+  "selection_metric": "validation macro_f1",
+  "best_name": "bigram_balanced",
+  "results": [
+    {
+      "name": "majority_baseline",
+      "config": {
+        "strategy": "most_frequent"
+      },
+      "training_seconds": 0.012010300008114427,
+      "metrics": {
+        "accuracy": 0.4345,
+        "macro_f1": 0.20192866271639365,
+        "weighted_f1": 0.2632140118508191,
+        "per_class": {
+          "negative": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 312.0
+          },
+          "neutral": {
+            "precision": 0.4345,
+            "recall": 1.0,
+            "f1-score": 0.6057859881491809,
+            "support": 869.0
+          },
+          "positive": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 819.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            312,
+            0
+          ],
+          [
+            0,
+            869,
+            0
+          ],
+          [
+            0,
+            819,
+            0
+          ]
+        ],
+        "label_order": [
+          "negative",
+          "neutral",
+          "positive"
+        ]
+      },
+      "run_id": "09135762583d4e25a0ab2e00b7e04b7a"
+    },
+    {
+      "name": "unigram",
+      "config": {
+        "name": "unigram",
+        "ngram_range": [
+          1,
+          1
+        ],
+        "max_features": 50000,
+        "min_df": 2,
+        "C": 1.0,
+        "class_weight": null
+      },
+      "training_seconds": 2.52254959999118,
+      "metrics": {
+        "accuracy": 0.6845,
+        "macro_f1": 0.6366765853665098,
+        "weighted_f1": 0.6783904666690572,
+        "per_class": {
+          "negative": {
+            "precision": 0.6237113402061856,
+            "recall": 0.38782051282051283,
+            "f1-score": 0.4782608695652174,
+            "support": 312.0
+          },
+          "neutral": {
+            "precision": 0.6431334622823984,
+            "recall": 0.7652474108170311,
+            "f1-score": 0.6988964792433,
+            "support": 869.0
+          },
+          "positive": {
+            "precision": 0.7551813471502591,
+            "recall": 0.7118437118437119,
+            "f1-score": 0.732872407291012,
+            "support": 819.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            121,
+            154,
+            37
+          ],
+          [
+            52,
+            665,
+            152
+          ],
+          [
+            21,
+            215,
+            583
+          ]
+        ],
+        "label_order": [
+          "negative",
+          "neutral",
+          "positive"
+        ]
+      },
+      "run_id": "a34ea02baa714d8eb4280cdb42bd2c5f",
+      "vocabulary_size": 20083
+    },
+    {
+      "name": "bigram",
+      "config": {
+        "name": "bigram",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 100000,
+        "min_df": 2,
+        "C": 1.0,
+        "class_weight": null
+      },
+      "training_seconds": 7.564810399984708,
+      "metrics": {
+        "accuracy": 0.6865,
+        "macro_f1": 0.638542375593516,
+        "weighted_f1": 0.6797888732258243,
+        "per_class": {
+          "negative": {
+            "precision": 0.6538461538461539,
+            "recall": 0.3814102564102564,
+            "f1-score": 0.4817813765182186,
+            "support": 312.0
+          },
+          "neutral": {
+            "precision": 0.6422372227579557,
+            "recall": 0.766398158803222,
+            "f1-score": 0.6988457502623295,
+            "support": 869.0
+          },
+          "positive": {
+            "precision": 0.7528809218950064,
+            "recall": 0.717948717948718,
+            "f1-score": 0.735,
+            "support": 819.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            119,
+            162,
+            31
+          ],
+          [
+            41,
+            666,
+            162
+          ],
+          [
+            22,
+            209,
+            588
+          ]
+        ],
+        "label_order": [
+          "negative",
+          "neutral",
+          "positive"
+        ]
+      },
+      "run_id": "3a6a302325e849298d422ad2e29493ed",
+      "vocabulary_size": 100000
+    },
+    {
+      "name": "bigram_balanced",
+      "config": {
+        "name": "bigram_balanced",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 100000,
+        "min_df": 2,
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "training_seconds": 7.176511699974071,
+      "metrics": {
+        "accuracy": 0.671,
+        "macro_f1": 0.650375595757323,
+        "weighted_f1": 0.6751463162286191,
+        "per_class": {
+          "negative": {
+            "precision": 0.4727272727272727,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.5531914893617021,
+            "support": 312.0
+          },
+          "neutral": {
+            "precision": 0.6927016645326505,
+            "recall": 0.622554660529344,
+            "f1-score": 0.6557575757575758,
+            "support": 869.0
+          },
+          "positive": {
+            "precision": 0.7612323491655969,
+            "recall": 0.724053724053724,
+            "f1-score": 0.7421777221526908,
+            "support": 819.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            208,
+            79,
+            25
+          ],
+          [
+            167,
+            541,
+            161
+          ],
+          [
+            65,
+            161,
+            593
+          ]
+        ],
+        "label_order": [
+          "negative",
+          "neutral",
+          "positive"
+        ]
+      },
+      "run_id": "1aa4ac3440bd457784007022ebe2f3c9",
+      "vocabulary_size": 100000
+    },
+    {
+      "name": "bigram_low_c",
+      "config": {
+        "name": "bigram_low_c",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 100000,
+        "min_df": 2,
+        "C": 0.25,
+        "class_weight": null
+      },
+      "training_seconds": 4.87775079999119,
+      "metrics": {
+        "accuracy": 0.653,
+        "macro_f1": 0.5574634205716446,
+        "weighted_f1": 0.6299765743560097,
+        "per_class": {
+          "negative": {
+            "precision": 0.6829268292682927,
+            "recall": 0.1794871794871795,
+            "f1-score": 0.28426395939086296,
+            "support": 312.0
+          },
+          "neutral": {
+            "precision": 0.6025974025974026,
+            "recall": 0.8009205983889528,
+            "f1-score": 0.6877470355731226,
+            "support": 869.0
+          },
+          "positive": {
+            "precision": 0.7260812581913499,
+            "recall": 0.6764346764346765,
+            "f1-score": 0.7003792667509482,
+            "support": 819.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            56,
+            207,
+            49
+          ],
+          [
+            13,
+            696,
+            160
+          ],
+          [
+            13,
+            252,
+            554
+          ]
+        ],
+        "label_order": [
+          "negative",
+          "neutral",
+          "positive"
+        ]
+      },
+      "run_id": "ebe4fb004679414e8170624444a68088",
+      "vocabulary_size": 100000
+    },
+    {
+      "name": "bigram_compact",
+      "config": {
+        "name": "bigram_compact",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 60000,
+        "min_df": 3,
+        "C": 2.0,
+        "class_weight": null
+      },
+      "training_seconds": 6.606164400000125,
+      "metrics": {
+        "accuracy": 0.6895,
+        "macro_f1": 0.6501183985435239,
+        "weighted_f1": 0.685233626811392,
+        "per_class": {
+          "negative": {
+            "precision": 0.6398104265402843,
+            "recall": 0.4326923076923077,
+            "f1-score": 0.5162523900573613,
+            "support": 312.0
+          },
+          "neutral": {
+            "precision": 0.6513486513486514,
+            "recall": 0.7502876869965478,
+            "f1-score": 0.6973262032085561,
+            "support": 869.0
+          },
+          "positive": {
+            "precision": 0.751269035532995,
+            "recall": 0.7228327228327228,
+            "f1-score": 0.7367766023646546,
+            "support": 819.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            135,
+            147,
+            30
+          ],
+          [
+            51,
+            652,
+            166
+          ],
+          [
+            25,
+            202,
+            592
+          ]
+        ],
+        "label_order": [
+          "negative",
+          "neutral",
+          "positive"
+        ]
+      },
+      "run_id": "9043d9e98cab4fe8b2ee00523cf26617",
+      "vocabulary_size": 60000
+    }
+  ],
+  "model_metadata": {
+    "dataset_revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+    "label_mapping": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive"
+    },
+    "selection_metric": "validation macro_f1",
+    "best_run_id": "1aa4ac3440bd457784007022ebe2f3c9",
+    "best_configuration": {
+      "name": "bigram_balanced",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 100000,
+      "min_df": 2,
+      "C": 1.0,
+      "class_weight": "balanced"
+    },
+    "versions": {
+      "python": "3.13.2",
+      "scikit_learn": "1.9.1",
+      "numpy": "2.5.5",
+      "joblib": "1.6.0",
+      "mlflow": "3.18.0"
+    }
+  }
+}

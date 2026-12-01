@@ -1,0 +1,74 @@
+{
+  "near_duplicate_pairs_sha256": "b881c1ba3f9f833479646f4201311c3b8baf8a256bd923be9c9ed751586d130f",
+  "revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+  "exact": {
+    "repeated_text_groups": 25,
+    "extra_rows": 29,
+    "same_label_repeated_groups": 22,
+    "conflicting_groups": 3,
+    "conflicting_rows": 6,
+    "conflicts": [
+      {
+        "rows": [
+          {
+            "split": "train",
+            "index": 16293,
+            "label": 2
+          },
+          {
+            "split": "train",
+            "index": 43865,
+            "label": 1
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "split": "train",
+            "index": 16929,
+            "label": 1
+          },
+          {
+            "split": "train",
+            "index": 18334,
+            "label": 2
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "split": "train",
+            "index": 28331,
+            "label": 1
+          },
+          {
+            "split": "train",
+            "index": 45079,
+            "label": 0
+          }
+        ]
+      }
+    ]
+  },
+  "near_duplicate_method": "casefold, whitespace normalization, word/symbol token trigrams; set Jaccard >= 0.8; at least 3 distinct trigrams; identical normalized text grouped",
+  "near_duplicate_normalized_text_pairs": 236,
+  "row_pair_counts_by_split": {
+    "test-test": 1,
+    "train-train": 218,
+    "train-validation": 20,
+    "validation-validation": 1
+  },
+  "affected_rows_by_split_pair": {
+    "test-test": 2,
+    "train-train": 368,
+    "train-validation": 37,
+    "validation-validation": 2
+  },
+  "skipped_rows_with_fewer_than_three_distinct_trigrams": {
+    "train": 4,
+    "test": 92
+  },
+  "candidate_comparisons": 685
+}

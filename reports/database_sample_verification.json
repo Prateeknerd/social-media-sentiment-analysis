@@ -1,0 +1,120 @@
+{
+  "sample": "first 10 pinned training rows; two explicit stored predictions; temporary sample database",
+  "sample_posts": 10,
+  "before": {
+    "basis": "prediction_events",
+    "total_predictions": 0,
+    "total_analyzed_posts": 0,
+    "most_frequent_sentiment": null
+  },
+  "persisted_predictions": [
+    {
+      "id": "869c0d23-86a5-48cc-93b3-7bfc4b404b1c",
+      "post_id": "21672bf9-dabe-5b0b-86ae-abf2d194ceed",
+      "model": "distilbert",
+      "sentiment": "neutral",
+      "class_index": 1,
+      "scores": {
+        "negative": 0.005780018866062164,
+        "neutral": 0.9009507894515991,
+        "positive": 0.09326914697885513
+      },
+      "artifact_version": "sha256:8d516c4718a5c40b00aecc659c0358991fe90ac1b7adc9948c62627e4a1a6046",
+      "predicted_at": "2026-12-01T12:12:24.056990+05:30",
+      "inference_duration_ms": 84.47840000008
+    },
+    {
+      "id": "3f1cc1cb-475d-46b2-9500-706675b1a951",
+      "post_id": "2aee3255-7209-52bd-9f14-8a88ce767425",
+      "model": "logistic_regression",
+      "sentiment": "negative",
+      "class_index": 0,
+      "scores": {
+        "negative": 0.4949031477024832,
+        "neutral": 0.2102346566689344,
+        "positive": 0.29486219562858246
+      },
+      "artifact_version": "sha256:32c754c84a0ef9eaeddbb03c33b3d14cb6341838c265f8c6a7f344ba2927c905",
+      "predicted_at": "2026-12-01T12:12:24.066616+05:30",
+      "inference_duration_ms": 0.9692000003269641
+    }
+  ],
+  "analytics": {
+    "/analytics/overview": {
+      "basis": "prediction_events",
+      "total_predictions": 2,
+      "total_analyzed_posts": 2,
+      "most_frequent_sentiment": "negative"
+    },
+    "/analytics/sentiment": {
+      "basis": "prediction_events",
+      "items": [
+        {
+          "sentiment": "negative",
+          "count": 1
+        },
+        {
+          "sentiment": "neutral",
+          "count": 1
+        }
+      ]
+    },
+    "/analytics/sources": {
+      "basis": "prediction_events",
+      "items": [
+        {
+          "source_id": "179a5e29-eacf-5d06-9742-3b76ebdfb413",
+          "source_name": "cardiffnlp/tweet_eval:sentiment",
+          "dataset_version": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+          "sentiment": "negative",
+          "count": 1
+        },
+        {
+          "source_id": "179a5e29-eacf-5d06-9742-3b76ebdfb413",
+          "source_name": "cardiffnlp/tweet_eval:sentiment",
+          "dataset_version": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+          "sentiment": "neutral",
+          "count": 1
+        }
+      ],
+      "limit": 50,
+      "offset": 0
+    },
+    "/analytics/models": {
+      "basis": "prediction_events",
+      "items": [
+        {
+          "model_id": "distilbert",
+          "artifact_version": "sha256:8d516c4718a5c40b00aecc659c0358991fe90ac1b7adc9948c62627e4a1a6046",
+          "sentiment": "neutral",
+          "count": 1
+        },
+        {
+          "model_id": "logistic_regression",
+          "artifact_version": "sha256:32c754c84a0ef9eaeddbb03c33b3d14cb6341838c265f8c6a7f344ba2927c905",
+          "sentiment": "negative",
+          "count": 1
+        }
+      ],
+      "limit": 50,
+      "offset": 0
+    },
+    "/analytics/splits": {
+      "basis": "prediction_events",
+      "items": [
+        {
+          "split": "train",
+          "sentiment": "negative",
+          "count": 1
+        },
+        {
+          "split": "train",
+          "sentiment": "neutral",
+          "count": 1
+        }
+      ],
+      "limit": 50,
+      "offset": 0
+    }
+  }
+}

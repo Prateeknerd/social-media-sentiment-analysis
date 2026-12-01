@@ -1,0 +1,179 @@
+{
+  "conditions": "Local Uvicorn on 127.0.0.1, auto device, one CPU thread, one initial request and five warm single requests per model; no test data used. Timings are machine-dependent.",
+  "health_before": {
+    "status": "ok",
+    "default_model_ready": false,
+    "all_models_ready": false,
+    "models": [
+      {
+        "id": "distilbert",
+        "type": "DistilBERT sequence classifier",
+        "supported_classes": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "default": true,
+        "available": true,
+        "loaded": false,
+        "state": "unloaded",
+        "device": null
+      },
+      {
+        "id": "logistic_regression",
+        "type": "TF-IDF + logistic regression",
+        "supported_classes": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "default": false,
+        "available": true,
+        "loaded": false,
+        "state": "unloaded",
+        "device": null
+      }
+    ]
+  },
+  "health_after": {
+    "status": "ok",
+    "default_model_ready": true,
+    "all_models_ready": true,
+    "models": [
+      {
+        "id": "distilbert",
+        "type": "DistilBERT sequence classifier",
+        "supported_classes": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "default": true,
+        "available": true,
+        "loaded": true,
+        "state": "ready",
+        "device": "cuda"
+      },
+      {
+        "id": "logistic_regression",
+        "type": "TF-IDF + logistic regression",
+        "supported_classes": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "default": false,
+        "available": true,
+        "loaded": true,
+        "state": "ready",
+        "device": "cpu"
+      }
+    ]
+  },
+  "docs_http_status": 200,
+  "compare_test_rows": 12284,
+  "models": {
+    "distilbert": {
+      "cold_first_http_ms": 6208.906599989859,
+      "warm_single_median_inference_ms": 3.5309000231791288,
+      "single_response": {
+        "sentiment": "positive",
+        "class_index": 2,
+        "model": "distilbert",
+        "scores": {
+          "negative": 0.0037070070393383503,
+          "neutral": 0.004306979477405548,
+          "positive": 0.9919860363006592
+        },
+        "inference_duration_ms": 152.52910001436248
+      },
+      "batch_response": {
+        "model": "distilbert",
+        "predictions": [
+          {
+            "sentiment": "positive",
+            "class_index": 2,
+            "model": "distilbert",
+            "scores": {
+              "negative": 0.003687047865241766,
+              "neutral": 0.00449482724070549,
+              "positive": 0.9918181896209717
+            }
+          },
+          {
+            "sentiment": "negative",
+            "class_index": 0,
+            "model": "distilbert",
+            "scores": {
+              "negative": 0.9632587432861328,
+              "neutral": 0.030723273754119873,
+              "positive": 0.0060179815627634525
+            }
+          },
+          {
+            "sentiment": "neutral",
+            "class_index": 1,
+            "model": "distilbert",
+            "scores": {
+              "negative": 0.0041000330820679665,
+              "neutral": 0.8091528415679932,
+              "positive": 0.18674710392951965
+            }
+          }
+        ],
+        "inference_duration_ms": 18.018200004007667
+      }
+    },
+    "logistic_regression": {
+      "cold_first_http_ms": 518.8099999795668,
+      "warm_single_median_inference_ms": 0.674300012178719,
+      "single_response": {
+        "sentiment": "positive",
+        "class_index": 2,
+        "model": "logistic_regression",
+        "scores": {
+          "negative": 0.034060190129071896,
+          "neutral": 0.016715384464055245,
+          "positive": 0.9492244254068729
+        },
+        "inference_duration_ms": 14.158500009216368
+      },
+      "batch_response": {
+        "model": "logistic_regression",
+        "predictions": [
+          {
+            "sentiment": "positive",
+            "class_index": 2,
+            "model": "logistic_regression",
+            "scores": {
+              "negative": 0.01627330237254053,
+              "neutral": 0.00952582804150404,
+              "positive": 0.9742008695859554
+            }
+          },
+          {
+            "sentiment": "negative",
+            "class_index": 0,
+            "model": "logistic_regression",
+            "scores": {
+              "negative": 0.9398400820508318,
+              "neutral": 0.03936951614503969,
+              "positive": 0.020790401804128587
+            }
+          },
+          {
+            "sentiment": "negative",
+            "class_index": 0,
+            "model": "logistic_regression",
+            "scores": {
+              "negative": 0.4792524767978494,
+              "neutral": 0.35903065801625256,
+              "positive": 0.1617168651858982
+            }
+          }
+        ],
+        "inference_duration_ms": 0.6193000008352101
+      }
+    }
+  }
+}

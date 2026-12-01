@@ -1,0 +1,3315 @@
+{
+  "note": "Patterns overlap, are proxies, and do not establish causes of error; So is not a complete emoji detector.",
+  "validation_rows": 2000,
+  "incorrect": 658,
+  "pattern_counts": {
+    "negation": {
+      "all": 329,
+      "errors": 149
+    },
+    "informal_slang": {
+      "all": 55,
+      "errors": 22
+    },
+    "hashtag": {
+      "all": 352,
+      "errors": 119
+    },
+    "unicode_other_symbol": {
+      "all": 0,
+      "errors": 0
+    }
+  },
+  "errors": [
+    {
+      "source_index": 6,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 10,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 13,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 14,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 17,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 23,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 27,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 30,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 33,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 39,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 40,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 41,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 52,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 53,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 54,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 57,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 60,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 65,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 67,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 68,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 69,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 71,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 77,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 78,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 79,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 81,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 85,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 86,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 89,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 90,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 96,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 99,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 103,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 104,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 109,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 118,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 119,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 123,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 126,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 127,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 129,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 130,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 133,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 143,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 146,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 148,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 149,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 154,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 155,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 156,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 158,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 159,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 165,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 177,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 178,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 183,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 185,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 186,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 187,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 188,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 189,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 193,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 196,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 197,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 198,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 200,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 203,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 205,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 208,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 212,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 215,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 216,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 217,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 221,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 222,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 223,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 228,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 229,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 237,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 243,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 244,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 249,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 252,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 263,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 264,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 266,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 271,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 272,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 273,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 274,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 275,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 276,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 280,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 285,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 286,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 288,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 292,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 293,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 294,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 295,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 296,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 306,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 311,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 317,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 325,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 327,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 328,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 330,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 332,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 333,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 338,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 339,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 342,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 345,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 346,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 348,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 352,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 354,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 355,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 356,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 358,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 360,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 361,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 363,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 368,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 373,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 375,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 379,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 382,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 389,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 392,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 394,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 396,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 397,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 404,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 405,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 406,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 409,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 410,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 421,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 426,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 427,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 428,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 439,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 452,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 461,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 464,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 465,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 469,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 471,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 472,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 475,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 476,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 477,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 478,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 482,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 483,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 485,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 488,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 492,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 498,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 501,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 502,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 503,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 505,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 506,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 510,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 512,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 516,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 518,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 519,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 521,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 523,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 526,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 528,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 531,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 533,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 539,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 540,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 542,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 544,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 547,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 555,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 557,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 558,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 562,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 563,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 564,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 566,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 569,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 573,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 574,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 577,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 581,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 585,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 587,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 589,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 592,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 599,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 601,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 614,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 616,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 620,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 622,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 624,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 627,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 632,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 633,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 634,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 637,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 640,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 642,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 650,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 651,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 653,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 655,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 656,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 659,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 660,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 667,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 669,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 670,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 673,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 677,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 678,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 679,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 680,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 681,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 685,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 691,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 693,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 698,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 699,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 703,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 705,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 706,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 710,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 713,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 715,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 720,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 721,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 724,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 725,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 726,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 727,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 728,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 729,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 736,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 737,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 740,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 741,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 743,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 756,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 759,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 760,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 761,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 765,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 766,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 769,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 770,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 771,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 778,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 779,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 780,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 781,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 786,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 791,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 794,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 795,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 797,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 799,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 800,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 803,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 805,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 807,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 809,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 810,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 818,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 825,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 829,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 840,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 843,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 845,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 846,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 847,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 850,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 854,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 855,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 856,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 858,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 859,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 863,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 864,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 873,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 880,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 881,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 884,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 885,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 891,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 896,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 900,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 905,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 908,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 913,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 914,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 917,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 919,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 920,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 922,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 930,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 933,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 936,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 945,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 946,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 949,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 952,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 956,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 958,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 967,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 969,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 973,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 980,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 985,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 986,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 990,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 994,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 995,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 997,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 998,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1005,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1006,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1012,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1014,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1015,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1016,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1018,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1019,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1020,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1022,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1023,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1024,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1025,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1026,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1027,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1029,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1030,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1031,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1033,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1038,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1039,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1041,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1044,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1049,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1053,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1055,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1057,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1059,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1064,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1067,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1071,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1072,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1074,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1078,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1084,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1085,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1091,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1093,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1094,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1097,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1101,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1107,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1112,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1114,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1118,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1120,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1122,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1123,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1124,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1126,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1127,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1128,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1135,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1137,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1138,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1139,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1142,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1144,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1146,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1148,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1151,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1158,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1159,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1160,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1162,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1163,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1164,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1165,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1166,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1171,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1172,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1174,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1176,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1179,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1184,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1188,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1189,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1203,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1205,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1206,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1209,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1210,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1214,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1218,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1219,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1221,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1222,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1223,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1224,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1226,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1229,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1231,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1235,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1239,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1254,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1255,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1263,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1264,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1267,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1279,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1281,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1282,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1285,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1288,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1296,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1297,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1301,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1308,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1309,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1310,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1312,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1315,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1317,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1323,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1324,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1325,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1329,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1334,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1342,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1348,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1349,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1351,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1355,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1357,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1358,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1360,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1365,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1371,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1373,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1377,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1378,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1379,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1380,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1381,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1382,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1384,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1385,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1387,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1389,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1394,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1395,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1401,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1406,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1409,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1411,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1418,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1421,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1426,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1427,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1430,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1436,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1437,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1440,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1442,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1447,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1449,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1451,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1454,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1460,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1461,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1462,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1470,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1473,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1479,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1482,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1484,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1486,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1487,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1488,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1489,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1490,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1491,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1493,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1494,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1499,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1503,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1505,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1506,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1507,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1509,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1511,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1521,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1522,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1523,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1524,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1527,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1528,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1531,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1532,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1534,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1536,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1540,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1547,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1549,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1551,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1553,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1560,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1561,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1562,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1572,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1573,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1574,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1575,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1576,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1579,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1581,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1585,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1586,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1593,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1595,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1597,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1598,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1600,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1604,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1605,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1608,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1609,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1620,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1630,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1631,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1633,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1638,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1644,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1648,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1654,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1655,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1659,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1661,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1662,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1664,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1665,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1666,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1668,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1670,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1671,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1672,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1673,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1676,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1677,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1681,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1688,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1689,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1693,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1698,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1700,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1702,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1704,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1705,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1707,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1708,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1714,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1719,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1729,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1732,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1733,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1742,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1743,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1751,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1752,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1754,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1757,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1762,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1764,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1768,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1777,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1778,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1784,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1785,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1792,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1798,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1800,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1805,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1808,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1809,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1815,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1816,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1818,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1819,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1824,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1825,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1831,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1835,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1838,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1842,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1843,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1848,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1855,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1860,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1863,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1865,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1869,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1871,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1875,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1877,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1878,
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1883,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1884,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1887,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1894,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1896,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1900,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1905,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1906,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1908,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1910,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1911,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1912,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1914,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1915,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1920,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1922,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1923,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1924,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1926,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1927,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1933,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1934,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1936,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1952,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1964,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1967,
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1971,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1972,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1973,
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1984,
+      "true": "neutral",
+      "predicted": "positive"
+    },
+    {
+      "source_index": 1986,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1988,
+      "true": "positive",
+      "predicted": "neutral"
+    },
+    {
+      "source_index": 1996,
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "source_index": 1998,
+      "true": "neutral",
+      "predicted": "negative"
+    }
+  ]
+}

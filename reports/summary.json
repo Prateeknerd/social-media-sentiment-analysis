@@ -1,0 +1,273 @@
+{
+  "dataset": "cardiffnlp/tweet_eval",
+  "configuration": "sentiment",
+  "revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+  "labels": {
+    "0": "negative",
+    "1": "neutral",
+    "2": "positive"
+  },
+  "split_quality": [
+    {
+      "split": "train",
+      "rows": 45615,
+      "missing_text": 0,
+      "blank_text": 0,
+      "missing_label": 0,
+      "invalid_label": 0
+    },
+    {
+      "split": "validation",
+      "rows": 2000,
+      "missing_text": 0,
+      "blank_text": 0,
+      "missing_label": 0,
+      "invalid_label": 0
+    },
+    {
+      "split": "test",
+      "rows": 12284,
+      "missing_text": 0,
+      "blank_text": 0,
+      "missing_label": 0,
+      "invalid_label": 0
+    }
+  ],
+  "sentiment_counts": [
+    {
+      "sentiment": "negative",
+      "train": 7093,
+      "validation": 312,
+      "test": 3972
+    },
+    {
+      "sentiment": "neutral",
+      "train": 20673,
+      "validation": 869,
+      "test": 5937
+    },
+    {
+      "sentiment": "positive",
+      "train": 17849,
+      "validation": 819,
+      "test": 2375
+    }
+  ],
+  "within_split_duplicates": [
+    {
+      "split": "train",
+      "extra_duplicate_rows": 29,
+      "distinct_repeated_texts": 25
+    },
+    {
+      "split": "validation",
+      "extra_duplicate_rows": 0,
+      "distinct_repeated_texts": 0
+    },
+    {
+      "split": "test",
+      "extra_duplicate_rows": 0,
+      "distinct_repeated_texts": 0
+    }
+  ],
+  "overlap": [
+    {
+      "split_a": "train",
+      "split_b": "validation",
+      "method": "exact",
+      "shared_distinct_texts": 0,
+      "rows_in_a": 0,
+      "rows_in_b": 0
+    },
+    {
+      "split_a": "train",
+      "split_b": "validation",
+      "method": "casefold_whitespace",
+      "shared_distinct_texts": 0,
+      "rows_in_a": 0,
+      "rows_in_b": 0
+    },
+    {
+      "split_a": "train",
+      "split_b": "test",
+      "method": "exact",
+      "shared_distinct_texts": 0,
+      "rows_in_a": 0,
+      "rows_in_b": 0
+    },
+    {
+      "split_a": "train",
+      "split_b": "test",
+      "method": "casefold_whitespace",
+      "shared_distinct_texts": 0,
+      "rows_in_a": 0,
+      "rows_in_b": 0
+    },
+    {
+      "split_a": "validation",
+      "split_b": "test",
+      "method": "exact",
+      "shared_distinct_texts": 0,
+      "rows_in_a": 0,
+      "rows_in_b": 0
+    },
+    {
+      "split_a": "validation",
+      "split_b": "test",
+      "method": "casefold_whitespace",
+      "shared_distinct_texts": 0,
+      "rows_in_a": 0,
+      "rows_in_b": 0
+    }
+  ],
+  "conflicting_exact_texts": 3,
+  "length_summary": [
+    {
+      "split": "test",
+      "characters_count": 12284,
+      "characters_mean": 91.35,
+      "characters_median": 95.0,
+      "characters_min": 6,
+      "characters_max": 141,
+      "characters_p95": 135.0,
+      "words_count": 12284,
+      "words_mean": 14.86,
+      "words_median": 15.0,
+      "words_min": 1,
+      "words_max": 32,
+      "words_p95": 24.0
+    },
+    {
+      "split": "train",
+      "characters_count": 45615,
+      "characters_mean": 106.93,
+      "characters_median": 113.0,
+      "characters_min": 10,
+      "characters_max": 200,
+      "characters_p95": 141.0,
+      "words_count": 45615,
+      "words_mean": 19.24,
+      "words_median": 20.0,
+      "words_min": 1,
+      "words_max": 35,
+      "words_p95": 27.0
+    },
+    {
+      "split": "validation",
+      "characters_count": 2000,
+      "characters_mean": 107.54,
+      "characters_median": 113.0,
+      "characters_min": 28,
+      "characters_max": 170,
+      "characters_p95": 141.0,
+      "words_count": 2000,
+      "words_mean": 19.44,
+      "words_median": 20.0,
+      "words_min": 4,
+      "words_max": 31,
+      "words_p95": 27.0
+    }
+  ],
+  "top_train_words": [
+    {
+      "token": "tomorrow",
+      "occurrences": 7257
+    },
+    {
+      "token": "may",
+      "occurrences": 6673
+    },
+    {
+      "token": "th",
+      "occurrences": 5892
+    },
+    {
+      "token": "my",
+      "occurrences": 4632
+    },
+    {
+      "token": "just",
+      "occurrences": 3932
+    },
+    {
+      "token": "day",
+      "occurrences": 3867
+    },
+    {
+      "token": "will",
+      "occurrences": 3642
+    },
+    {
+      "token": "he",
+      "occurrences": 3268
+    },
+    {
+      "token": "st",
+      "occurrences": 3141
+    },
+    {
+      "token": "me",
+      "occurrences": 3030
+    },
+    {
+      "token": "going",
+      "occurrences": 3029
+    },
+    {
+      "token": "not",
+      "occurrences": 2995
+    },
+    {
+      "token": "night",
+      "occurrences": 2974
+    },
+    {
+      "token": "out",
+      "occurrences": 2950
+    },
+    {
+      "token": "all",
+      "occurrences": 2918
+    },
+    {
+      "token": "if",
+      "occurrences": 2863
+    },
+    {
+      "token": "see",
+      "occurrences": 2822
+    },
+    {
+      "token": "friday",
+      "occurrences": 2706
+    },
+    {
+      "token": "sunday",
+      "occurrences": 2574
+    },
+    {
+      "token": "up",
+      "occurrences": 2528
+    },
+    {
+      "token": "like",
+      "occurrences": 2495
+    },
+    {
+      "token": "about",
+      "occurrences": 2448
+    },
+    {
+      "token": "time",
+      "occurrences": 2442
+    },
+    {
+      "token": "get",
+      "occurrences": 2233
+    },
+    {
+      "token": "i'm",
+      "occurrences": 2220
+    }
+  ]
+}

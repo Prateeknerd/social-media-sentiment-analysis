@@ -1,0 +1,85 @@
+{
+  "conditions": "First 128 validation texts, 3 timed passes, warmup, end-to-end tokenization and prediction, one CPU thread; wall-clock median, GPU synchronized. Loading excluded.",
+  "cases": {
+    "logistic_cpu_batch_1": {
+      "batch_size": 1,
+      "posts": 128,
+      "repeats": 3,
+      "run_seconds": [
+        0.0756171999964863,
+        0.07095419999677688,
+        0.08799209998687729
+      ],
+      "median_seconds": 0.0756171999964863,
+      "median_ms_per_post": 0.5907593749725493,
+      "posts_per_second": 1692.7365732392598
+    },
+    "logistic_cpu_batch_16": {
+      "batch_size": 16,
+      "posts": 128,
+      "repeats": 3,
+      "run_seconds": [
+        0.010060899978270754,
+        0.009784800000488758,
+        0.010196799994446337
+      ],
+      "median_seconds": 0.010060899978270754,
+      "median_ms_per_post": 0.07860078108024027,
+      "posts_per_second": 12722.519881566337
+    },
+    "transformer_cpu_batch_1": {
+      "batch_size": 1,
+      "posts": 128,
+      "repeats": 3,
+      "run_seconds": [
+        7.262998400023207,
+        6.470336500002304,
+        6.5574887999973726
+      ],
+      "median_seconds": 6.5574887999973726,
+      "median_ms_per_post": 51.23038124997947,
+      "posts_per_second": 19.519667345836915
+    },
+    "transformer_cpu_batch_16": {
+      "batch_size": 16,
+      "posts": 128,
+      "repeats": 3,
+      "run_seconds": [
+        4.8651507000031415,
+        4.927690400014399,
+        5.025326500006486
+      ],
+      "median_seconds": 4.927690400014399,
+      "median_ms_per_post": 38.49758125011249,
+      "posts_per_second": 25.975657886223125
+    },
+    "transformer_cuda_batch_1": {
+      "batch_size": 1,
+      "posts": 128,
+      "repeats": 3,
+      "run_seconds": [
+        0.5275076999969315,
+        0.5489260000176728,
+        0.577078199974494
+      ],
+      "median_seconds": 0.5489260000176728,
+      "median_ms_per_post": 4.288484375138069,
+      "posts_per_second": 233.18261477116954
+    },
+    "transformer_cuda_batch_16": {
+      "batch_size": 16,
+      "posts": 128,
+      "repeats": 3,
+      "run_seconds": [
+        0.10532480000983924,
+        0.09969830000773072,
+        0.0984726999886334
+      ],
+      "median_seconds": 0.09969830000773072,
+      "median_ms_per_post": 0.7788929688103963,
+      "posts_per_second": 1283.8734460875935
+    }
+  },
+  "logistic_artifact_bytes": 3430921,
+  "transformer_artifact_bytes": 268780750
+}

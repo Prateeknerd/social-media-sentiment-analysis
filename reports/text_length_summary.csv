@@ -1,0 +1,4 @@
+split,characters_count,characters_mean,characters_median,characters_min,characters_max,characters_p95,words_count,words_mean,words_median,words_min,words_max,words_p95
+test,12284,91.35,95.0,6,141,135.0,12284,14.86,15.0,1,32,24.0
+train,45615,106.93,113.0,10,200,141.0,45615,19.24,20.0,1,35,27.0
+validation,2000,107.54,113.0,28,170,141.0,2000,19.44,20.0,4,31,27.0

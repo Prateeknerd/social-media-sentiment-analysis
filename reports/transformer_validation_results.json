@@ -1,0 +1,139 @@
+{
+  "config": {
+    "checkpoint": "distilbert/distilbert-base-uncased",
+    "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "dataset_revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "torch_version": "2.11.0+cu128",
+    "cuda_version": "12.8",
+    "python_version": "3.13.2",
+    "transformers_version": "4.57.6",
+    "train_rows": 45563,
+    "validation_rows": 2000,
+    "batch_size": 8,
+    "gradient_accumulation": 2,
+    "max_length": 128,
+    "learning_rate": 2e-05,
+    "epochs": 2,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "seed": 42,
+    "mixed_precision_fp16": true,
+    "smoke": false,
+    "train_truncated": 0,
+    "validation_truncated": 0
+  },
+  "best_epoch": 2,
+  "fit_seconds": 527.8597280000104,
+  "peak_allocated_gpu_bytes": 1400624640,
+  "epochs": [
+    {
+      "epoch": 1,
+      "fit_seconds": 262.9377544000163,
+      "evaluation_seconds": 2.4619922999991104,
+      "mean_batch_loss": 0.6977080240050394,
+      "metrics": {
+        "accuracy": 0.737,
+        "macro_f1": 0.7189904202784961,
+        "weighted_f1": 0.7376464176479497,
+        "per_class": {
+          "negative": {
+            "precision": 0.6514657980456026,
+            "recall": 0.6410256410256411,
+            "f1-score": 0.6462035541195477,
+            "support": 312.0
+          },
+          "neutral": {
+            "precision": 0.7044228694714132,
+            "recall": 0.7514384349827388,
+            "f1-score": 0.7271714922048997,
+            "support": 869.0
+          },
+          "positive": {
+            "precision": 0.8107049608355091,
+            "recall": 0.7582417582417582,
+            "f1-score": 0.783596214511041,
+            "support": 819.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            200,
+            93,
+            19
+          ],
+          [
+            90,
+            653,
+            126
+          ],
+          [
+            17,
+            181,
+            621
+          ]
+        ],
+        "label_order": [
+          "negative",
+          "neutral",
+          "positive"
+        ]
+      }
+    },
+    {
+      "epoch": 2,
+      "fit_seconds": 264.9219735999941,
+      "evaluation_seconds": 2.0687328999920283,
+      "mean_batch_loss": 0.5024866427143178,
+      "metrics": {
+        "accuracy": 0.739,
+        "macro_f1": 0.7237348056208353,
+        "weighted_f1": 0.7393291265569739,
+        "per_class": {
+          "negative": {
+            "precision": 0.6443768996960486,
+            "recall": 0.6794871794871795,
+            "f1-score": 0.6614664586583463,
+            "support": 312.0
+          },
+          "neutral": {
+            "precision": 0.721120186697783,
+            "recall": 0.7111622554660529,
+            "f1-score": 0.7161066048667439,
+            "support": 869.0
+          },
+          "positive": {
+            "precision": 0.7960687960687961,
+            "recall": 0.7912087912087912,
+            "f1-score": 0.7936313533374157,
+            "support": 819.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            212,
+            89,
+            11
+          ],
+          [
+            96,
+            618,
+            155
+          ],
+          [
+            21,
+            150,
+            648
+          ]
+        ],
+        "label_order": [
+          "negative",
+          "neutral",
+          "positive"
+        ]
+      }
+    }
+  ],
+  "run_id": "2e57e550420746c890e3f83a9d4f61b1"
+}

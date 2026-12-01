@@ -1,0 +1,7 @@
+split_a,split_b,method,shared_distinct_texts,rows_in_a,rows_in_b
+train,validation,exact,0,0,0
+train,validation,casefold_whitespace,0,0,0
+train,test,exact,0,0,0
+train,test,casefold_whitespace,0,0,0
+validation,test,exact,0,0,0
+validation,test,casefold_whitespace,0,0,0

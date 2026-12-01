@@ -1,0 +1,3157 @@
+{
+  "validation_rows": 2000,
+  "transformer_errors": 522,
+  "both_wrong": 362,
+  "transformer_only_wrong": 160,
+  "traditional_only_wrong": 296,
+  "both_correct": 1182,
+  "pattern_counts": {
+    "negation": {
+      "all": 329,
+      "errors": 109
+    },
+    "informal_slang": {
+      "all": 55,
+      "errors": 20
+    },
+    "hashtag": {
+      "all": 352,
+      "errors": 91
+    }
+  },
+  "note": "Patterns overlap, do not prove error causes, and examples are validation-only.",
+  "errors": [
+    {
+      "source_index": 2,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 6,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 14,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 16,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 23,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 27,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 28,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 29,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 30,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 36,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 41,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 57,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 59,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 60,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 65,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 69,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 72,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 79,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 82,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 86,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 89,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 90,
+      "true": "negative",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 96,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 98,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 99,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 105,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 107,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 109,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 112,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 115,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 119,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 122,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 123,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 126,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 127,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 130,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 145,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 146,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 148,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 149,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 154,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 156,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 158,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 159,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 165,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 177,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 181,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 183,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 185,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 186,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 189,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 195,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 196,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 197,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 198,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 200,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 201,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 202,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 203,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 205,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 208,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 209,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 210,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 212,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 215,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 216,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 217,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 220,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 221,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 229,
+      "true": "negative",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 237,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 240,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 244,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 246,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 249,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 253,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 263,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 264,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 266,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 271,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 272,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 275,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 280,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 285,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 289,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 292,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 293,
+      "true": "negative",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 295,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 296,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 298,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 311,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 317,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 319,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 325,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 328,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 330,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 331,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 332,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 333,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 338,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 340,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 343,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 345,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 346,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 349,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 352,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 356,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 358,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 363,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 368,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 370,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 373,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 375,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 382,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 394,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 396,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 404,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 405,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 406,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 409,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 413,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 421,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 428,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 429,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 430,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 444,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 460,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 461,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 464,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 465,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 469,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 470,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 476,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 478,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 482,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 486,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 492,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 502,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 510,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 516,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 521,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 523,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 526,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 528,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 529,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 533,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 538,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 540,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 544,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 554,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 558,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 563,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 567,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 568,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 573,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 574,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 577,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 585,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 589,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 591,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 596,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 597,
+      "true": "negative",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 614,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 622,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 623,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 632,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 633,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 643,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 646,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 651,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 654,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 655,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 659,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 662,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 665,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 667,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 669,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 670,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 672,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 678,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 680,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 693,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 711,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 712,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 713,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 726,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 728,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 729,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 736,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 737,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 738,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 741,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 743,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 744,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 754,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 755,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 759,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 760,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 761,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 766,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 768,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 770,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 771,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 778,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 780,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 781,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 790,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 791,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 795,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 800,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 803,
+      "true": "negative",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 806,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 809,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 810,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 811,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 818,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 821,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 822,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 825,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 829,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 840,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 844,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 845,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 846,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 847,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 855,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 873,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 874,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 878,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 880,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 886,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 888,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 891,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 896,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 905,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 908,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 913,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 919,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 920,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 922,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 927,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 930,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 933,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 936,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 945,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 952,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 956,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 971,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 972,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 973,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 975,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 980,
+      "true": "negative",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 981,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 985,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 986,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 990,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 994,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 997,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 998,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1000,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1006,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1007,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1008,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1014,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1015,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1016,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1018,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1022,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1024,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1029,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1031,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1038,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1044,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1049,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1052,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1057,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1059,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1064,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1068,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1071,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1072,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1084,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1085,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1088,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1097,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1101,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1106,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1107,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1112,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1114,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1120,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1122,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1124,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1127,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1128,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1138,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1141,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1146,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1148,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1149,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1151,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1155,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1156,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1158,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1160,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1164,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1165,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1169,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1171,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1174,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1181,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1182,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1188,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1189,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1200,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1202,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1205,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1207,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1210,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1213,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1217,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1218,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1219,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1221,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1222,
+      "true": "negative",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1223,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1224,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1228,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1229,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1231,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1235,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1239,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1240,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1254,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1255,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1263,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1264,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1271,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1279,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1281,
+      "true": "negative",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1282,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1284,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1285,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1288,
+      "true": "negative",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1297,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1301,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1302,
+      "true": "negative",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1308,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1309,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1310,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1312,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1317,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1327,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1329,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1331,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1334,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1342,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1347,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1349,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1350,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1357,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1358,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1360,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1365,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1372,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1377,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1379,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1380,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1382,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1383,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1384,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1387,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1394,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1395,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1405,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1407,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1411,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1418,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1421,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1423,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1426,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1430,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1431,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1436,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1437,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1442,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1451,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1452,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1454,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1458,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1460,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1470,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1480,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1482,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1483,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1489,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1490,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1493,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1494,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1496,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1499,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1503,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1509,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1511,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1521,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1522,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1523,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1531,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1544,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1549,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1550,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1551,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1552,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1560,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1562,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1570,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1572,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1575,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1576,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1582,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1584,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1585,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1586,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1587,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1589,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1593,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1609,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1614,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1620,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1635,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1636,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1645,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1648,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1653,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1654,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1655,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1661,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1666,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1670,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1673,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1675,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1677,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1681,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1682,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1685,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1688,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1693,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1695,
+      "true": "negative",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1698,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1700,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1704,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1708,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1714,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1729,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1730,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1733,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1736,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1743,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1750,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1762,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1764,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1768,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1777,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1778,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1780,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1784,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1788,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1796,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1800,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1808,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1816,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1819,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1824,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1825,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1826,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1837,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1842,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1845,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1846,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1852,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1859,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1860,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1862,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1867,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1869,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1877,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1882,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1883,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1887,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1893,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1894,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1896,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1897,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1900,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1905,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1909,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1910,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1912,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1914,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1915,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1920,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1922,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1924,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1926,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1927,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1932,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1940,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1946,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1948,
+      "true": "positive",
+      "transformer": "negative",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1952,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1971,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1973,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1978,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1984,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "positive"
+    },
+    {
+      "source_index": 1986,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1988,
+      "true": "positive",
+      "transformer": "neutral",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1989,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1993,
+      "true": "negative",
+      "transformer": "neutral",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1995,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    },
+    {
+      "source_index": 1996,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1998,
+      "true": "neutral",
+      "transformer": "negative",
+      "traditional": "negative"
+    },
+    {
+      "source_index": 1999,
+      "true": "neutral",
+      "transformer": "positive",
+      "traditional": "neutral"
+    }
+  ]
+}

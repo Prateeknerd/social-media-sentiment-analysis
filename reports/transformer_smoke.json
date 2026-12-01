@@ -1,0 +1,86 @@
+{
+  "config": {
+    "checkpoint": "distilbert/distilbert-base-uncased",
+    "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "dataset_revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "torch_version": "2.11.0+cu128",
+    "cuda_version": "12.8",
+    "python_version": "3.13.2",
+    "transformers_version": "4.57.6",
+    "train_rows": 32,
+    "validation_rows": 16,
+    "batch_size": 8,
+    "gradient_accumulation": 2,
+    "max_length": 128,
+    "learning_rate": 2e-05,
+    "epochs": 1,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "seed": 42,
+    "mixed_precision_fp16": true,
+    "smoke": true,
+    "train_truncated": 0,
+    "validation_truncated": 0
+  },
+  "best_epoch": 1,
+  "fit_seconds": 0.7515346999862231,
+  "peak_allocated_gpu_bytes": 1365176320,
+  "epochs": [
+    {
+      "epoch": 1,
+      "fit_seconds": 0.7515346999862231,
+      "evaluation_seconds": 0.09979510001721792,
+      "mean_batch_loss": 1.0872955322265625,
+      "metrics": {
+        "accuracy": 0.1875,
+        "macro_f1": 0.1111111111111111,
+        "weighted_f1": 0.10416666666666666,
+        "per_class": {
+          "negative": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 4.0
+          },
+          "neutral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 7.0
+          },
+          "positive": {
+            "precision": 0.23076923076923078,
+            "recall": 0.6,
+            "f1-score": 0.3333333333333333,
+            "support": 5.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "label_order": [
+          "negative",
+          "neutral",
+          "positive"
+        ]
+      }
+    }
+  ],
+  "run_id": "aab47c5545e441c6b45ca03fccd301c9"
+}

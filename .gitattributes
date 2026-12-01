@@ -1,0 +1,9 @@
+# Preserve exact frozen bytes for SHA-256 verification across Git checkouts.
+scripts/final_evaluation.py -text
+src/data/preprocessing.py -text
+src/data/validation.py -text
+src/models/bootstrap.py -text
+src/models/evaluate.py -text
+src/models/features.py -text
+src/models/transformer_predict.py -text
+reports/final_evaluation_manifest.json -text
