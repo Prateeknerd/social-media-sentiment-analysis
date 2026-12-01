@@ -43,7 +43,7 @@ If script activation is restricted, use `.venv\Scripts\python.exe` directly. Ins
 5. Fine-tune a three-class DistilBERT model, track runs, and compare models on validation, including latency, size and error analysis (completed).
 6. Add the FastAPI inference backend and optional PostgreSQL persistence with retention controls (completed).
 7. Add the dashboard and keyword-frequency analysis (completed). Real historical trends require a suitable timestamped source.
-8. Add CI, containers and deployment documentation; deploy if hosting resources are available.
+8. Add local container configuration (implemented; runtime verification pending). CI and deployment remain future work.
 
 ## Current status and limitations
 
@@ -114,6 +114,47 @@ Keywords are literal token frequencies, not semantic topics: URLs and mentions a
 
 If the dashboard cannot connect, check the API address, server process and firewall. If prediction fails, verify that the frozen model artifacts and manifest exist and that the selected device is available. If database views fail, check `SENTIMENT_DATABASE_URL`, PostgreSQL availability and migrations; the API must receive the variable in its own terminal.
 
+## Local Docker Compose stack
+
+The Compose file defines three services on the private Compose network: `dashboard` calls `http://api:8000`, and the API connects to PostgreSQL at `db:5432`. API, dashboard and PostgreSQL host ports bind to `127.0.0.1`, not all interfaces. PostgreSQL uses the existing `sentiment_postgres` named volume. API and dashboard processes run as non-root users, expose service health checks, and restart unless stopped. The API defaults to CPU, lazily loads models, and does not train at startup. Each health check confirms that the service responds; it does not prove model readiness or database migrations. Services intentionally do not wait for one another, so predictions and model comparison remain usable when PostgreSQL is down.
+
+**Verification status:** Docker Desktop and Docker Compose were not available in the development environment. The configuration has had static YAML and local code checks only; image builds, Linux dependency compatibility, mounted model inference, health checks and persistence have not yet been verified in containers. Docker Desktop with Compose v2.24 or later and Linux containers is required. Windows users must allow Docker Desktop access to the drive containing the project or model directory, and model files must be readable by container user UID 10001. The API and dashboard have no authentication or rate limiting; this stack is for trusted local use, not public deployment.
+
+### Frozen model artifacts
+
+The build context excludes `models/`, data, credentials and local environments. The API mounts `./models` read-only by default. It needs `tfidf_logistic_regression.joblib`, `tfidf_logistic_regression.metadata.json`, and the complete `distilbert_sentiment/` directory including `model.safetensors`, configuration and tokenizer files. These artifacts are Git-ignored. A clone must obtain **the exact frozen artifacts from a trusted backup**; do not load untrusted Joblib files. The API verifies their hashes and the frozen inference code against the committed `reports/final_evaluation_manifest.json` before loading either model. Missing or altered files result in model-unavailable responses; the manifest must not be replaced to bypass verification.
+
+The [traditional training report](reports/traditional_model_evaluation.md), [transformer training report](reports/transformer_evaluation.md), pinned dataset/checkpoint revisions and package snapshots describe how the models were produced. Retraining on another machine may not reproduce byte-identical artifacts, especially across devices and operating systems; a newly trained model that fails the frozen hashes is not the evaluated model. No model is downloaded or trained by container startup. Set `SENTIMENT_MODEL_PATH` to an existing directory if the artifacts are elsewhere; Compose v2.24+ will fail rather than silently create a missing mount source. The Linux image pins the versions used for the saved scikit-learn pipeline and selects CPU PyTorch, but cross-platform model loading remains to be tested.
+
+### Start, migrate and stop
+
+From PowerShell in the project directory, after installing and starting Docker Desktop, use an existing frozen `models/` directory. The default database and user are both `sentiment`. Use the same password in both variables; URL encoding matters for characters such as `@`, `:` and `/`. The example below keeps the password out of the command itself, but environment variables are still visible to local processes and Docker administrators:
+
+```powershell
+$securePassword = Read-Host 'Local PostgreSQL password' -AsSecureString
+$env:POSTGRES_PASSWORD = [System.Net.NetworkCredential]::new('', $securePassword).Password
+$encodedPassword = [System.Uri]::EscapeDataString($env:POSTGRES_PASSWORD)
+$env:SENTIMENT_DATABASE_URL = "postgresql+psycopg://sentiment:${encodedPassword}@db:5432/sentiment"
+# Optional, existing directory containing the trusted frozen artifacts:
+# $env:SENTIMENT_MODEL_PATH = 'C:\path\to\models'
+docker compose config --quiet
+docker compose up -d --build
+docker compose ps
+# Once db is healthy, run the existing migrations explicitly:
+docker compose exec api python -m alembic upgrade head
+docker compose exec api python -m alembic current
+```
+
+Open [the dashboard](http://127.0.0.1:8501), [API health](http://127.0.0.1:8000/health), or [API documentation](http://127.0.0.1:8000/docs). Compose takes its values from the shell or a local `.env` file; `.env.example` shows placeholders and is not automatically loaded by the application. Never commit a real `.env`. Do not print `docker compose config` without `--quiet`, since the rendered configuration can contain credentials. The PostgreSQL initialization variables apply only when the volume is first created; changing them later does not update the existing database user or password.
+
+Run `docker compose down` to stop the stack while **retaining** its named database volume. `docker compose down -v` deletes the volume and its stored data; use it only when that data is no longer needed. Database changes are never automatically removed or reset. The database-only host workflow below remains available via the localhost-bound PostgreSQL port.
+
+### Runtime checks after Docker installation
+
+Run `docker compose ps` and inspect `docker compose logs api dashboard db` for startup errors. Confirm `/health` and `/models/compare` respond, then send one sample request to `/predict` for each model and open the dashboard. A healthy API can still have missing models; check `/models` and perform predictions to verify the mount, dependencies and hashes. Confirm PostgreSQL is healthy, run the migration commands above, explicitly ingest or create a test record through the documented database workflow, and check the analytics endpoints. Restart only the database with `docker compose restart db` and confirm the test record remains. Finally stop PostgreSQL and confirm prediction and saved comparison still work, then restart it. These checks are still outstanding; no container build or runtime result is claimed.
+
+If a mount is missing or inaccessible, check `SENTIMENT_MODEL_PATH`, Windows drive sharing, file permissions and the frozen manifest. For database errors, confirm the URL uses host `db`, encoded credentials, a healthy database and applied migrations. If the dashboard cannot reach the API, inspect service logs and the internal API address. `docker compose config --quiet` checks the resolved Compose configuration without printing secrets, but it does not verify runtime behavior.
+
 ### Installation and startup
 
 Install the project with its API, development and transformer extras. On Windows with an NVIDIA GPU, install a compatible CUDA-enabled PyTorch build first, as shown in [the transformer report](reports/transformer_evaluation.md). The trained models, tokenizer, `reports/final_evaluation_manifest.json`, `reports/final_test_results.json`, and `reports/model_inference_benchmark.json` must be present locally; model weights are excluded from Git. Load Joblib artifacts and their manifest only from trusted sources. From the project root in PowerShell:
@@ -183,7 +224,7 @@ Ingestion is explicit and bounded; it does not run at startup. Stored text may s
 
 ### Start PostgreSQL and migrate
 
-No local PostgreSQL or Docker installation was found during development. The supplied Compose file starts only PostgreSQL and binds its port to localhost. After installing Docker, run from the project root in PowerShell:
+No global PostgreSQL or Docker installation was found during development. The Compose file includes PostgreSQL and binds its port to localhost; `docker compose up -d db` starts only that service. After installing Docker, run from the project root in PowerShell:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
