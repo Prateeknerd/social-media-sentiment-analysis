@@ -1,5 +1,7 @@
 # Social Media Sentiment Analysis
 
+[![CI](https://github.com/Prateeknerd/social-media-sentiment-analysis/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Prateeknerd/social-media-sentiment-analysis/actions/workflows/ci.yml)
+
 An incremental portfolio project for classifying English social media posts as negative, neutral, or positive and exploring the results. The original dataset splits have been downloaded and audited. Both models have been evaluated on validation and the original held-out test split. FastAPI, optional PostgreSQL persistence, and a Streamlit dashboard are available locally.
 
 ## Initial architecture
@@ -43,12 +45,39 @@ If script activation is restricted, use `.venv\Scripts\python.exe` directly. Ins
 5. Fine-tune a three-class DistilBERT model, track runs, and compare models on validation, including latency, size and error analysis (completed).
 6. Add the FastAPI inference backend and optional PostgreSQL persistence with retention controls (completed).
 7. Add the dashboard and keyword-frequency analysis (completed). Real historical trends require a suitable timestamped source.
-8. Add and verify the local container configuration (completed). CI and deployment remain future work.
+8. Add and verify the local container configuration (completed). A CI workflow is prepared; hosted verification and deployment remain future work.
 
 ## Current status and limitations
 
 The pinned TweetEval sentiment data and model weights are local, Git-ignored artifacts; a fresh clone needs the artifacts recreated or obtained from a trusted source. No hosted service is configured. Model scores are not calibrated confidence probabilities. Automated tests run with `python -m pytest`.
 
+
+## Continuous integration
+
+The [CI workflow](.github/workflows/ci.yml) runs on pushes to `master`, pull requests targeting `master`, and manual dispatch. It has read-only repository permissions and cancels superseded runs for the same branch or pull request. CI checks changes automatically; it does **not** deploy the application or publish images. The badge above links to the hosted workflow and its current status; inspect an actual run before treating CI as passed.
+
+The Python job uses an Ubuntu runner, Python 3.13, CPU-only PyTorch and pinned inference dependencies from `docker/requirements-*.txt`; other project and development dependencies use the ranges in `pyproject.toml`, so this is not a fully locked environment. The earlier local model work used Windows and CUDA, while CI uses Linux and CPU. Pip downloads are cached. The job runs `pip check`, Ruff, Alembic migrations, and the entire Pytest collection against an isolated PostgreSQL 17 service named `sentiment_test`; the test credentials are disposable CI-only values. Pytest checks include preprocessing and synthetic-model units, mocked API and dashboard tests, and real PostgreSQL constraints and analytics. Small synthetic test fixtures fit a toy logistic classifier and instantiate a random tiny transformer; CI does not retrain either frozen model or access the held-out test set.
+
+The repository does not contain the frozen model weights or raw dataset. In a clean checkout, four tests are expected to skip: the real-artifact API integration, the real logistic artifact, the real transformer checkpoint, and real TweetEval ingestion. Pytest prints their reasons. `scripts/check_ci_report.py` rejects any unexpected skip and verifies that PostgreSQL tests actually passed. JUnit results are uploaded for seven days. A local Linux CPU clean-checkout rehearsal passed 101 tests, including seven PostgreSQL tests, and skipped those four; that is not a hosted GitHub Actions result. Tests using actual frozen artifacts remain local until an appropriate trusted artifact source is provided.
+
+The separate Docker job validates Compose, builds both images, and starts an isolated PostgreSQL/API/dashboard stack without model weights. It checks migrations, health, saved comparison, empty database analytics, and dashboard-to-API networking, then removes that disposable CI stack. It cannot verify real inference or artifact hashes without the excluded models. It does not publish images. GitHub-hosted runners are fresh, so the Docker job does not depend on a persistent local image cache.
+
+To reproduce the Python checks locally in a clean checkout with an **isolated** PostgreSQL database named `sentiment_test`, create and migrate that database first, then in PowerShell with the project virtual environment activated:
+
+```powershell
+python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch==2.11.0+cpu"
+python -m pip install -r docker/requirements-api.txt -r docker/requirements-dashboard.txt -e ".[dev,transformer,api,dashboard]"
+python -m pip check
+python -m ruff check .
+$env:SENTIMENT_TEST_DATABASE_URL = "postgresql+psycopg://<test-user>:<encoded-password>@127.0.0.1:5432/sentiment_test"
+$env:SENTIMENT_TEST_DATABASE_CONFIRM = "sentiment_test"
+$env:SENTIMENT_DATABASE_URL = $env:SENTIMENT_TEST_DATABASE_URL
+python -m alembic upgrade head
+python -m pytest -q -ra --junitxml=pytest-results.xml
+python scripts/check_ci_report.py pytest-results.xml # only for a clean checkout without models or raw data
+```
+
+The database tests truncate test tables and intentionally refuse a database that is not explicitly named and confirmed as `sentiment_test` on localhost. Never point them at development or production data. See the PostgreSQL section for Docker setup and password encoding. For CI-like Docker checks, use the Compose commands below with an empty `models/` directory and a separate Compose project name. If CI fails, inspect the failing job, pytest skip reasons and uploaded XML; verify service readiness, migrations, dependencies and the configured database before retrying. Model-inference errors require the trusted frozen artifacts and cannot be diagnosed from the artifact-free Docker smoke test alone.
 
 ## Dataset exploration
 

@@ -19,3 +19,4 @@ mlflow.db
 mlflow.db-*
 mlartifacts/
 reports/final_test_predictions.npz
+pytest-results.xml
