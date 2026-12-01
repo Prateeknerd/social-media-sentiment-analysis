@@ -1,10 +1,12 @@
 """FastAPI application entry point; models load lazily on first use."""
+import os
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 
 from api.config import Settings
 from api.model_manager import ModelManager
+from api.public_security import PublicRequestGuard
 from api.routes.database import router as database_router
 from api.routes.models import router as models_router
 from api.routes.predictions import router as predictions_router
@@ -28,7 +30,10 @@ def create_app(settings: Settings | None = None, manager: ModelManager | None = 
     app.state.database = database_provider if database_provider is not None else DatabaseProvider()
     app.include_router(models_router)
     app.include_router(predictions_router)
-    app.include_router(database_router)
+    if os.getenv("SENTIMENT_PUBLIC_MODE") == "1":
+        app.add_middleware(PublicRequestGuard)
+    else:
+        app.include_router(database_router)
     return app
 
 

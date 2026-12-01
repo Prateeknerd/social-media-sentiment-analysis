@@ -38,5 +38,5 @@ testpaths = ["tests"]
 target-version = "py311"
 line-length = 100
 [tool.setuptools.packages.find]
-include = ["src*", "api*", "dashboard*"]
+include = ["src*", "api*", "dashboard*", "deployment*"]
 

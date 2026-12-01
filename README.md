@@ -4,13 +4,16 @@
 
 An incremental portfolio project for classifying English social media posts as negative, neutral, or positive and exploring the results. The original dataset splits have been downloaded and audited. Both models have been evaluated on validation and the original held-out test split. FastAPI, optional PostgreSQL persistence, and a Streamlit dashboard are available locally.
 
-## Initial architecture
+## Architecture
 
-```text
-Historical labeled posts -> validation and split audit -> preprocessing
-  -> TF-IDF + logistic regression / fine-tuned transformer
-  -> evaluation and experiment tracking -> versioned model artifacts
-  -> FastAPI inference -> PostgreSQL -> Streamlit analytics
+```mermaid
+flowchart LR
+    data[TweetEval posts] --> prep[Audit and preprocessing]
+    prep --> models[Frozen logistic regression and DistilBERT]
+    models --> api[FastAPI inference]
+    ui[Streamlit dashboard] --> api
+    api -->|Explicit persistence| db[(PostgreSQL)]
+    db -->|Analytics| api
 ```
 
 Training and inference are separate. The API loads an existing artifact and never trains on a request. The dashboard calls the API and does not load models itself.
@@ -45,12 +48,45 @@ If script activation is restricted, use `.venv\Scripts\python.exe` directly. Ins
 5. Fine-tune a three-class DistilBERT model, track runs, and compare models on validation, including latency, size and error analysis (completed).
 6. Add the FastAPI inference backend and optional PostgreSQL persistence with retention controls (completed).
 7. Add the dashboard and keyword-frequency analysis (completed). Real historical trends require a suitable timestamped source.
-8. Add and verify the local container configuration (completed). A CI workflow is prepared; hosted verification and deployment remain future work.
+8. Add and verify local containers and GitHub Actions CI (completed). A public-demo configuration is prepared; cloud deployment is optional and has not been performed.
 
 ## Current status and limitations
 
 The pinned TweetEval sentiment data and model weights are local, Git-ignored artifacts; a fresh clone needs the artifacts recreated or obtained from a trusted source. No hosted service is configured. Model scores are not calibrated confidence probabilities. Automated tests run with `python -m pytest`.
 
+
+## Deployment status
+
+The full FastAPI, PostgreSQL and Streamlit application is verified locally with Docker Compose. **There is no live demo URL:** no public cloud service or paid subscription was created. [Deployment preparation](reports/deployment_preparation.md) compares free and low-cost options and documents their limits. Streamlit Community Cloud is a possible free experiment, but the existing Compose architecture and security controls have not been verified on that platform.
+
+For a future approved deployment, `deployment/Dockerfile` prepares a CPU-only, inference-only container: Streamlit listens on port 7860, FastAPI listens only on loopback, and all database routes are disabled. The dashboard explains that database pages are unavailable. Shared per-process prediction rate, concurrency and body-size limits supplement existing input validation; they do not replace platform-level abuse protection or a production security review. The public demonstration does not store submitted text in PostgreSQL. The local three-service setup and its optional persistence are unchanged.
+
+```mermaid
+flowchart LR
+    visitor[Visitor] --> dashboard[Public Streamlit]
+    dashboard -->|localhost only| api[Private FastAPI]
+    api --> models[Verified frozen models]
+    store[Private artifact store] -. immutable revision and hashes .-> models
+```
+
+The model artifacts are not in GitHub. To prepare reviewable bundles on your own machine, run the commands below from the activated project environment. The destination directories must be new and outside the repository; the model bundle contains only manifest-verified model and tokenizer files and must be treated as sensitive until you decide where to store it.
+
+```powershell
+python -m scripts.prepare_space models "$env:TEMP\sentiment-frozen-bundle"
+python -m scripts.prepare_space space "$env:TEMP\sentiment-space-bundle"
+```
+
+The model manager verifies SHA-256 hashes before loading, and the optional Space startup can download only a pinned full commit from a private Hugging Face model repository using a read-only platform secret. No model or application bundle is uploaded by these commands. See the [deployment report](reports/deployment_preparation.md) for future upload steps, security tradeoffs and hosting comparisons. Do not publish a demo before choosing a suitable free platform and reviewing its access controls and resource limits.
+
+To try the inference-only container **locally** with the existing trusted model files:
+
+```powershell
+docker build -f deployment/Dockerfile -t sentiment-public-demo .
+$modelPath = (Resolve-Path .\models).Path
+docker run --rm -p 127.0.0.1:7860:7860 --mount "type=bind,source=$modelPath,target=/app/models,readonly" sentiment-public-demo
+```
+
+Open `http://127.0.0.1:7860` and stop the foreground container with Ctrl+C. The container verifies both models before starting and loads them lazily on first use. It does not expose the internal API port on the host. The local Compose instructions below continue to support database storage separately.
 
 ## Continuous integration
 
@@ -116,6 +152,12 @@ The dashboard provides overview counts, individual and batch predictions, model 
 ![Dashboard overview](docs/screenshots/overview.jpg)
 
 ![Model comparison](docs/screenshots/model_comparison.jpg)
+
+The following local public-mode screenshot uses a synthetic example. A [12-second screenshot walkthrough](docs/dashboard-walkthrough.gif) shows prediction, batch analysis and comparison; it is a sequence of captured screens, not a continuous recording.
+
+![Sentiment prediction](docs/screenshots/prediction.jpg)
+
+![Batch analysis](docs/screenshots/batch.jpg)
 
 Start the API and dashboard in separate PowerShell terminals, from the project directory:
 

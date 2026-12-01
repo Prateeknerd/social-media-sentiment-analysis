@@ -21,7 +21,7 @@ def get_api(base_url: str) -> APIClient:
 st.sidebar.header("Sentiment analysis")
 page = st.sidebar.radio("Navigation", ["Overview", "Sentiment prediction", "Batch analysis", "Model comparison", "Post explorer", "Keywords and hashtags"])
 base_url = os.getenv("SENTIMENT_API_URL", "http://127.0.0.1:8000")
-st.sidebar.caption("API: " + base_url)
+st.sidebar.caption("API: internal service" if os.getenv("SENTIMENT_PUBLIC_MODE") == "1" else "API: " + base_url)
 try:
     api = get_api(base_url)
     api.health()
@@ -36,4 +36,8 @@ except (APIError, ValueError) as exc:
 PAGES = {"Overview": views.overview, "Sentiment prediction": views.prediction, "Batch analysis": views.batch,
          "Model comparison": views.comparison, "Post explorer": views.explorer,
          "Keywords and hashtags": views.keywords}
+if os.getenv("SENTIMENT_PUBLIC_MODE") == "1" and page in {"Overview", "Post explorer", "Keywords and hashtags"}:
+    st.title(page)
+    st.info("Database storage and analytics are disabled in this public demonstration. Prediction and model comparison remain available.")
+    st.stop()
 PAGES[page](api)

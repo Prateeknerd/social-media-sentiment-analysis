@@ -52,6 +52,10 @@ class APIClient:
         if response.status_code >= 400:
             if response.status_code == 422:
                 message = "The API rejected the input. Check the text, model, and batch limits."
+            elif response.status_code == 429:
+                message = "The demo is busy or its shared prediction limit was reached. Please try again later."
+            elif response.status_code == 413:
+                message = "The request is too large. Reduce the text or batch size."
             elif response.status_code == 503:
                 try:
                     detail = response.json().get("detail")
